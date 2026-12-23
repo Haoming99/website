@@ -22,15 +22,16 @@
                 <p class="name" style="text-align: center;">
                   Haoming Li
                 </p>
-                <p>I am a Ph.D. student of Computer Science at Arizona State University advised by Prof. <a href="https://scholar.google.com/citations?hl=en&user=k2suuZgAAAAJ&view_op=list_works&sortby=pubdate">Yezhou (YZ) Yang</a></p>
+                <p>I am a Ph.D. student in Computer Science at <a href="https://www.asu.edu/" target="_blank">Arizona State University</a>, advised by Prof. <a href="https://scholar.google.com/citations?hl=en&user=k2suuZgAAAAJ&view_op=list_works&sortby=pubdate">Yezhou (YZ) Yang</a> in the Active Perception Group. In Summer 2026 I was an AI Resident at RoboForce, working on world action models for contact-rich manipulation.</p>
 
-                <p>Before it, I was a research assistant advised by <a href="https://www.cis.upenn.edu/~kostas/" target="_blank">Prof. Kostas Daniilidis</a> in the <a href="https://www.grasp.upenn.edu/" target="_blank">General Robotics, Automation, Sensing and Perception (GRASP) Laboratory</a> at the <a href="https://www.seas.upenn.edu/" target="_blank">University of Pennsylvania</a>. I completed my master's degree in Electrical Engineering at <a href="https://www.seas.upenn.edu/" target="_blank">UPenn</a> co-supervised by <a href="https://nbfigueroa.github.io/" target="_blank">Prof. Nadia Figueroa</a> and <a href="https://pratikac.github.io/" target="_blank">Prof. Pratik Chaudhari</a>. I recieved my bachelor's degree in Electrical and Information Engrineering at the <a href="https://en.cugb.edu.cn/" target="_blank">China University of Geosciences, Beijing</a> advised by <a href="https://people.ucas.ac.cn/~_yanliu?language=en" target="_blank">Prof. Yan Liu</a> and <a href="https://people.ucas.ac.cn/~kmchen" target="_blank">Prof. Keming Chen</a>. </p>
+                <p>Before that, I was a research assistant advised by <a href="https://www.cis.upenn.edu/~kostas/" target="_blank">Prof. Kostas Daniilidis</a> in the <a href="https://www.grasp.upenn.edu/" target="_blank">General Robotics, Automation, Sensing and Perception (GRASP) Laboratory</a> at the <a href="https://www.seas.upenn.edu/" target="_blank">University of Pennsylvania</a>. I completed my master's degree in Electrical Engineering at <a href="https://www.seas.upenn.edu/" target="_blank">UPenn</a> co-supervised by <a href="https://nbfigueroa.github.io/" target="_blank">Prof. Nadia Figueroa</a> and <a href="https://pratikac.github.io/" target="_blank">Prof. Pratik Chaudhari</a>. I received my bachelor's degree in Electronic and Information Engineering at the <a href="https://en.cugb.edu.cn/" target="_blank">China University of Geosciences, Beijing</a> advised by <a href="https://people.ucas.ac.cn/~_yanliu?language=en" target="_blank">Prof. Yan Liu</a> and <a href="https://people.ucas.ac.cn/~kmchen" target="_blank">Prof. Keming Chen</a>. </p>
 
                 <p>You can reach me at <em>lihaomingforreal [at] gmail [dot] com</em>.</p>
 
                 <p style="text-align:center">
                   <a href="mailto:lihaomingforreal@gmail.com">Email</a> &nbsp;/&nbsp;
-                  <a href="data/cv_202503.pdf">CV</a> &nbsp;/&nbsp;
+                  <a href="data/cv_202612.pdf">CV</a> &nbsp;/&nbsp;
+                  <a href="https://github.com/Haoming99">GitHub</a> &nbsp;/&nbsp;
                   <a href="https://www.linkedin.com/in/haoming-li-2b5946261/">LinkedIn</a>
                 </p>
               </td>
@@ -44,7 +45,7 @@
               <td style="padding:20px;width:100%;vertical-align:middle">
                 <h2>Research</h2>
                 <p>
-                  My research goal is to develop computer vision systems that can intelligently interact with the physical world. To achieve it, I focus on robot learning, video generative model, and 3D vision. 
+                  My research goal is to build vision systems that can intelligently interact with the physical world. I work on world action models and video generative models for robot manipulation, touch and 3D geometry for contact-rich tasks, and 3D vision.</p>
             </tr>
           </tbody></table>
           <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
@@ -53,6 +54,48 @@
 
 
               
+<tr>
+    <td style="padding:20px;width:25%;vertical-align:middle">
+      <a href="https://haoming99.github.io/4DTac/"><img src="https://haoming99.github.io/4DTac/static/images/teaser.png" width="300" alt="4DTac teaser"></a>
+    </td>
+    <td style="padding:20px;width:75%;vertical-align:middle">
+      <a href="https://arxiv.org/abs/2612.36281" target="_blank">
+        <span class="papertitle">4DTac: Imagining Touch from Visual Geometry for Contact-Rich Manipulation</span>
+      </a>
+      <br>
+      <strong>Haoming Li</strong>, <a href="https://scholar.google.com/citations?hl=en&user=k2suuZgAAAAJ">Yezhou Yang</a>, Taha Shaheen, Xuechao Zhang, Tingyu Zhang, Heni Ben Amor, Yu Zhang, Xu Xie
+      <br>
+      <em>arXiv</em>, 2026
+      <br>
+      <a href="https://haoming99.github.io/4DTac/">Project Page</a> /
+      <a href="https://arxiv.org/abs/2612.36281">arXiv</a> /
+      <a href="https://github.com/Haoming99/4DTac">Code</a> /
+      <a href="https://huggingface.co/Haoming99/4DTac">Models</a>
+      <p></p>
+      <p>4DTac lets robot policies perceive and predict contact without tactile hardware by treating touch as 3D geometry. A lightweight renderer infers pseudo-tactile signals from camera-derived scene geometry and robot kinematics, and a tactile expert feeds them to a world action model as a 4D tactile modality. It raises flex-&pi; from 78.8% to 82.8% on UniVTAC and zero-shot success on a real UR5 from 63.3% to 73.3%.</p>
+    </td>
+  </tr>
+
+  <tr>
+    <td style="padding:20px;width:25%;vertical-align:middle">
+      <a href="https://roboforce-ai.github.io/contact-wam/"><img src="https://roboforce-ai.github.io/contact-wam/static/images/real_world.jpg" width="300" alt="Contact-WAM real-world results"></a>
+    </td>
+    <td style="padding:20px;width:75%;vertical-align:middle">
+      <a href="https://arxiv.org/abs/2612.01086" target="_blank">
+        <span class="papertitle">Contact-WAM: Unifying Geometry and Touch in World Action Models</span>
+      </a>
+      <br>
+      Arman Akbari*, Fan Zhang*, Christopher Hazard, <strong>Haoming Li</strong>, Mahimana Bhatt, Cheng Fei, Yu Ding, Jian Zheng*
+      <br>
+      <em>arXiv</em>, 2026 &nbsp; (* equal contribution)
+      <br>
+      <a href="https://roboforce-ai.github.io/contact-wam/">Project Page</a> /
+      <a href="https://arxiv.org/abs/2612.01086">arXiv</a>
+      <p></p>
+      <p>A 10.5B-parameter world action model that jointly predicts future images, 3D geometry, semantic features, touch and actions with one checkpoint across tasks. It reaches 90.3% average success on UniVTAC and 90% on real-world USB insertion.</p>
+    </td>
+  </tr>
+
   <tr onmouseout="switchImage('project1-image', 'images/grasping.gif')" 
       onmouseover="switchImage('project1-image', 'images/net_work.png')">
     <td style="padding:20px;width:25%;vertical-align:middle">
@@ -69,7 +112,7 @@
       <br>
       <strong>Haoming Li</strong>*, <a href="https://jiangwenpl.github.io/">Wen Jiang</a>*, <a href="https://www.cis.upenn.edu/~kostas/">Kostas Daniilidis</a>
       <br>
-      Paper in perparation 
+      Paper in preparation 
       <br>
       <a href="https://github.com/Haoming99/DiffGrasp/tree/main" target="_blank">
         Code
@@ -180,7 +223,7 @@ Penetrating Radar using Faster R-CNN</span>
     <br>
                 <a href="https://people.ucas.ac.cn/~_yanliu?language=en">Yan Liu</a>,
                 <strong>Haoming Li</strong>, 
-                Mingzhe Hunang,
+                Mingzhe Huang,
                 <a href="https://people.ucas.ac.cn/~0007255?language=en">Deyuan Chen</a>,
                 Bo Zhao,
     <br>
